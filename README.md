@@ -41,7 +41,7 @@ My work combines **institutional-level financial engineering** with **hands-on b
 
 ## 📌 Selected Projects
 
-### 🌞 SuryaToken
+### 🌞 [SuryaToken](https://github.com/Louis-HK/SuryaToken)
 
 Blockchain-powered renewable energy initiative aligned with Indonesia’s 2030 CO₂ reduction targets.
 → Tokenized incentive model for green energy adoption.
@@ -73,6 +73,7 @@ Development of secure financial workflows based on SWIFT GPI & MT103 standards.
 
 Deployment of high-performance Ethereum nodes and MEV systems for advanced on-chain operations.
 → Built for speed, resilience, and scalability.
+→ Open source: [Eth-Node-Monitor](https://github.com/Louis-HK/Eth-Node-Monitor) (Flask monitor for Geth + Beacon node sync) · [Ethereedge-Node-Service](https://github.com/Louis-HK/Ethereedge-Node-Service) (EtherEdge RPC)
 
 ---
 
@@ -83,10 +84,24 @@ Execution of complex acquisitions and structuring strategies across jurisdiction
 
 ---
 
+## 📂 Public Repositories
+
+| Repository | Stack | About |
+|---|---|---|
+| [SuryaToken](https://github.com/Louis-HK/SuryaToken) | Solidity | Tokenized incentive infrastructure for Indonesia’s energy transition |
+| [Eth-Node-Monitor](https://github.com/Louis-HK/Eth-Node-Monitor) | Python · Flask | Web monitor for Execution (Geth) and Consensus (Beacon) layer sync |
+| [Ethereedge-Node-Service](https://github.com/Louis-HK/Ethereedge-Node-Service) | Shell | EtherEdge RPC: dedicated low-latency Ethereum RPC & WebSocket endpoints for MEV and arbitrage |
+| [bank-crypto-integration-suite](https://github.com/Louis-HK/bank-crypto-integration-suite) | JavaScript | Banking & crypto API integration, secure node management, fiat/crypto orchestration |
+| [compta-stripe](https://github.com/Louis-HK/compta-stripe) | TypeScript | Pre-accounting SaaS for Stripe users: monthly receipts journal, VAT summary, fee reports |
+| [monthlydocs](https://github.com/Louis-HK/monthlydocs) | TypeScript | B2B SaaS that collects monthly documents from clients for bookkeepers |
+| [Cold-Outreach-Cleaner](https://github.com/Louis-HK/Cold-Outreach-Cleaner) | Next.js · TypeScript · Prisma | Rewrites cold outreach messages: shorter, no buzzwords, prospect-focused |
+
+---
+
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=solidity,python,javascript,nodejs,docker,linux,git,github,ethereum,polygon,html,css,vscode" />
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=solidity,typescript,javascript,python,nodejs,nextjs,flask,bash,linux,docker,nginx,postgres,git,github,html,css,vscode&perline=9" />
 </p>
 
 ---
@@ -94,17 +109,18 @@ Execution of complex acquisitions and structuring strategies across jurisdiction
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Louis-HK&show_icons=true&theme=radical" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louis-HK&layout=compact&theme=radical" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Louis-HK&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Louis-HK&layout=compact&theme=radical&hide_border=true&cache_seconds=86400" height="165" alt="Top languages"/>
 </p>
 
 ---
 
 ## 📫 Contact
 
-* LinkedIn: https://www.linkedin.com/in/louis-legal/
+* LinkedIn: [linkedin.com/in/louis-legal](https://www.linkedin.com/in/louis-legal/)
 * Email: [legal.law.service@proton.me](mailto:legal.law.service@proton.me)
-* Website: https://asiahlegaljaya.com/
+* Website: [asiahlegaljaya.com](https://asiahlegaljaya.com/)
+* X / Twitter: [@autrement_votre](https://x.com/autrement_votre)
 
 ---
 
