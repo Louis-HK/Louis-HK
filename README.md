@@ -14,7 +14,7 @@ My work combines **institutional-level financial engineering** with **hands-on b
 
 * Mergers & Acquisitions (M&A)
 * Cross-border structuring & regulatory optimization
-* High-value financial instruments (MTN, SBLC, SPV)
+* Structured finance & SPV structuring
 * Strategic growth and capital deployment
 
 ### 🔗 Blockchain & DeFi
@@ -64,7 +64,7 @@ Automated cross-exchange arbitrage leveraging AI and ultra-fast execution strate
 
 ### 🛡️ Secure Cross-Border Transfers
 
-Development of secure financial workflows based on SWIFT GPI & MT103 standards.
+Design of secure cross-border payment workflows bridging traditional banking and blockchain settlement ([bank-crypto-integration-suite](https://github.com/Louis-HK/bank-crypto-integration-suite)).
 → Focus on reliability, traceability, and compliance.
 
 ---
